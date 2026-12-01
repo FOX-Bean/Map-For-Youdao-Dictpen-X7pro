@@ -1,0 +1,6 @@
+packages:
+  - 'ui'
+
+allowBuilds:
+  es5-ext: true
+  uglifyjs-webpack-plugin: true
